@@ -35,6 +35,17 @@ python3 -m unittest -v test_agent_eval                 # 15 tests, no model need
 
 The example compares a one-line summarizer prompt with one that asks for a title, three bullets and under 80 words.
 
+A real run on 6 Dec 2026 (Claude Code with Haiku, 8 sessions, 1 min 49 s):
+
+| | control | candidate |
+|---|---|---|
+| mean grade (0-10) | 6.00 | 9.50 |
+| three_bullets | 0% | 100% |
+| under_80_words | 0% | 75% |
+| other criteria | 100% | 100% |
+
+Decision: **adopt**. The candidate went up and no criterion got worse.
+
 ## Write your own eval
 
 A folder with `eval.json`, the two instruction files, a scorer and one folder of input files per case:
