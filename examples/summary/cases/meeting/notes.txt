@@ -1,0 +1,14 @@
+Weekly sync, product team.
+
+We agreed to move the beta launch from the 12th to the 19th, because the payment provider still has not approved the
+production keys and nobody wants to launch with checkout disabled. Ana will call the provider on Monday and post the
+answer in the channel. If the keys are not approved by Wednesday, we cut checkout from the beta and launch on the 19th
+anyway, with a waiting list instead.
+
+Support load went up 30% after the last release. Most tickets are about the new export dialog: people do not find the
+"include subtitles" option because it is hidden under "Advanced". Design will move it to the main panel this sprint.
+
+Hiring: two interviews for the backend role this week. The take-home was replaced by a paid half-day pairing session,
+which candidates rated much better in the last round.
+
+Next sync moves to Thursday because of the holiday.

@@ -1,0 +1,17 @@
+Release 2.4.0
+
+Added
+- Batch export: select several clips and export them in one queue, with progress per clip.
+- Keyboard shortcut to jump to the next silence longer than one second.
+
+Changed
+- Waveform drawing is 3x faster on long files (over one hour), because peaks are now cached on disk.
+- The default subtitle font size went from 42 to 48 px to match the new safe area on vertical video.
+
+Fixed
+- Projects saved on Windows with accented folder names could not be opened on macOS.
+- Undo after a ripple delete sometimes restored the clip on the wrong track.
+- Export stopped at 99% when the output folder was on a network drive that went to sleep.
+
+Removed
+- The legacy XML importer. Use the new importer, which reads the same files and keeps markers.

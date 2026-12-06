@@ -1,0 +1,13 @@
+{
+  "control": "control.md",
+  "candidate": "candidate.md",
+  "scorer": "scorer.py",
+  "k": 2,
+  "timeout_min": 5,
+  "permission_mode": "acceptEdits",
+  "claude_args": ["--model", "haiku"],
+  "cases": [
+    {"id": "meeting", "files": "cases/meeting", "prompt": "Summarize the text file in this folder."},
+    {"id": "changelog", "files": "cases/changelog", "prompt": "Summarize the text file in this folder."}
+  ]
+}
