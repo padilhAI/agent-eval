@@ -1,4 +1,4 @@
-# agent-eval
+<h1><img src="docs/banner.png" alt="agent-eval: changed a prompt, skill or CLAUDE.md? Prove it is better before you adopt it. Control against candidate, graded by a scorer you write."></h1>
 
 Unit tests for agent instructions. Before you change the prompt, skill or `CLAUDE.md` an agent runs on, run the
 current version (control) and the new one (candidate) on the same fixed cases, grade both with checks you write, and
@@ -10,6 +10,8 @@ caught a bug in my own scorer (it failed clips that correctly dropped a trailing
 tests too.
 
 ## How a run works
+
+![Flow: fixed cases run with the control and the candidate instructions in Claude Code, your scorer grades both, RESULT.md compares them. Adopt if the mean goes up and no criterion gets worse; otherwise reject.](docs/how-it-works.png)
 
 1. Every case is copied into a folder with a neutral name (`a/run-3f9c01ab`). The arms are drawn as `a` and `b`, so
    neither the agent nor you, reading the logs, can tell which is which.
